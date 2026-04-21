@@ -1,0 +1,3 @@
+Upstream OFDMA Channels
+RecordID,CurrentTime,Channel,LockedStatus,ProfileID,ChannelID,Frequency,Power
+,,,,,,

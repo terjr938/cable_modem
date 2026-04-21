@@ -1,0 +1,132 @@
+Cable Diagnostic
+
+Status: Good
+
+Action:
+Your setup looks fine. If you can't access the internet, make sure you properly activated the modem. If modem has been activated and you still can't access the internet, contact your service provider for troubleshooting help.
+If you can access the internet but has other internet issue, the Netgear Cable Knowledge Base can provide additional troubleshooting info.
+
+CM Status: Good
+
+Downstream Status: Good
+
+    Downstream Power Level: Good
+
+    Downstream SNR Level: Good
+
+Upstream Status: Good
+
+    Upstream Power Level: Good
+
+
+Current Time: Tue Apr 21 08:48:30 2026
+
+Startup Procedure
+Acquire Downstream Channel: 567000000 Hz  Locked
+Connectivity State:          OK       Operational
+Boot State:                  OK       Operational
+Security:                   Enabled   BPI+
+IP Provisioning Mode:       Honor MDD   IPv6 only
+
+
+Downstream Bonded Channels
+Channel LockedStatus Modulation ChannelID  Frequency     Power    SNR   Correctables Uncorrectables     
+      1     Locked     QAM256     28     567000000 Hz     1.1     40.7     8     27
+      2     Locked     QAM256      1     405000000 Hz     2.6     41.1     1003     3897
+      3     Locked     QAM256      2     411000000 Hz     2.3     41     1176     5112
+      4     Locked     QAM256      3     417000000 Hz     2.1     41     1097     4540
+      5     Locked     QAM256      4     423000000 Hz     1.8     40.9     1144     4473
+      6     Locked     QAM256      5     429000000 Hz     1.6     40.8     1298     5469
+      7     Locked     QAM256      6     435000000 Hz     1.6     40.9     1086     4825
+      8     Locked     QAM256      7     441000000 Hz     1.6     40.9     949     4144
+      9     Locked     QAM256      8     447000000 Hz     1.7     40.9     1073     4615
+     10     Locked     QAM256      9     453000000 Hz     1.6     40.9     1109     4689
+     11     Locked     QAM256     10     459000000 Hz     1.4     40.9     957     3901
+     12     Locked     QAM256     11     465000000 Hz     1.4     40.8     1104     4356
+     13     Locked     QAM256     12     471000000 Hz     1.4     40.8     1109     4126
+     14     Locked     QAM256     13     477000000 Hz     1.5     40.9     1058     4364
+     15     Locked     QAM256     14     483000000 Hz     1.6     40.9     1346     5003
+     16     Locked     QAM256     15     489000000 Hz     1.6     40.9     1098     5530
+     17     Locked     QAM256     16     495000000 Hz     1.3     40.9     2988     5694
+     18     Locked     QAM256     17     501000000 Hz     1.2     40.8     1273     5509
+     19     Locked     QAM256     18     507000000 Hz     1.1     40.8     1322     5323
+     20     Locked     QAM256     19     513000000 Hz     1.3     40.9     1239     4899
+     21     Locked     QAM256     20     519000000 Hz     1.4     40.9     776     3876
+     22     Locked     QAM256     21     525000000 Hz     1.4     40.9     1565     6119
+     23     Locked     QAM256     22     531000000 Hz     1.2     40.9     2661     6867
+     24     Locked     QAM256     23     537000000 Hz     1.1     40.7     1164     4724
+     25     Locked     QAM256     24     543000000 Hz     1     40.7     938     3731
+     26     Locked     QAM256     25     549000000 Hz     1     40.6     1054     4545
+     27     Locked     QAM256     26     555000000 Hz     1.1     40.6     1558     4243
+     28     Locked     QAM256     27     561000000 Hz     1.2     40.7     1805     4180
+     29     Locked     QAM256     29     573000000 Hz     0.9     40.7     776     4102
+     30     Locked     QAM256     30     579000000 Hz     0.8     40.6     1257     4531
+     31     Locked     QAM256     31     585000000 Hz     0.9     40.7     2262     7432
+     32     Locked     QAM256     32     591000000 Hz     1     40.7     2498     5488
+
+Upstream Bonded Channels
+Channel   LockedStatus  ChannelType ChannelID   SymbolRate        Frequency       Power     
+      1       Locked       ATDMA     18       5120 Ksym/sec       22800000 Hz       40.5 dBmV
+      2       Locked       ATDMA     17       5120 Ksym/sec       16400000 Hz       39.8 dBmV
+      3       Locked       ATDMA     19       5120 Ksym/sec       29200000 Hz       41.0 dBmV
+      4       Locked       ATDMA     20       5120 Ksym/sec       35600000 Hz       41.5 dBmV
+      5       Not Locked       Unknown      0       0       0       0.0
+      6       Not Locked       Unknown      0       0       0       0.0
+      7       Not Locked       Unknown      0       0       0       0.0
+      8       Not Locked       Unknown      0       0       0       0.0
+
+Downstream OFDM Channels
+Channel   LockedStatus  ProfileID  ChannelID    Frequency       Power       SNR/MER    ActiveSubcarrier    Unerror    Correctable   Uncorrectable
+      1     Locked     0 ,1 ,3 ,2     193     690000000 Hz     0.48 dBmV     40.2 dB     628 ~ 3467     2966466512     2806305572     846
+      2     Locked     0 ,1 ,3 ,2     194     957000000 Hz     -0.82 dBmV     39.4 dB     148 ~ 3947     3077009526     2580702898     78362
+
+Upstream OFDMA Channels
+Channel   LockedStatus    ProfileID    ChannelID    Frequency       Power
+      1     Locked     12 ,13     43     36200000 Hz     38.5 dBmV
+      2     Not Locked     0      0     0 Hz     0 dBmV
+
+Event Log
+         Time               Priority     Description
+Tue Apr 21 08:31:56 2026     Notice (6)     CM-STATUS message sent. Event Type Code: 24; Chan ID: 194; DSID: N/A; MAC Addr: N/A; OFDM/OFDMA Profile ID: 3.;CM-MAC=e0:46:ee:8e:10:7b;CMTS-MAC=00:90:f0:6d:00:00;CM-QOS=1.1;CM-VER=3.1;
+Tue Apr 21 08:23:51 2026     Notice (6)     CM-STATUS message sent. Event Type Code: 16; Chan ID: 194; DSID: N/A; MAC Addr: N/A; OFDM/OFDMA Profile ID: 3.;CM-MAC=e0:46:ee:8e:10:7b;CMTS-MAC=00:90:f0:6d:00:00;CM-QOS=1.1;CM-VER=3.1;
+Tue Apr 21 08:14:32 2026     Notice (6)     CM-STATUS message sent. Event Type Code: 24; Chan ID: 194; DSID: N/A; MAC Addr: N/A; OFDM/OFDMA Profile ID: 3.;CM-MAC=e0:46:ee:8e:10:7b;CMTS-MAC=00:90:f0:6d:00:00;CM-QOS=1.1;CM-VER=3.1;
+Tue Apr 21 08:11:10 2026     Notice (6)     CM-STATUS message sent. Event Type Code: 16; Chan ID: 194; DSID: N/A; MAC Addr: N/A; OFDM/OFDMA Profile ID: 3.;CM-MAC=e0:46:ee:8e:10:7b;CMTS-MAC=00:90:f0:6d:00:00;CM-QOS=1.1;CM-VER=3.1;
+Tue Apr 21 07:50:21 2026     Critical (3)     Started Unicast Maintenance Ranging - No Response received - T3 time-out;CM-MAC=e0:46:ee:8e:10:7b;CMTS-MAC=00:90:f0:6d:00:00;CM-QOS=1.1;CM-VER=3.1;
+Tue Apr 21 05:31:40 2026     Notice (6)     US profile assignment change. US Chan ID: 43; Previous Profile: 11 13; New Profile: 12 13.;CM-MAC=e0:46:ee:8e:10:7b;CMTS-MAC=00:90:f0:6d:00:00;CM-QOS=1.1;CM-VER=3.1;
+Tue Apr 21 05:24:55 2026     Notice (6)     US profile assignment change. US Chan ID: 43; Previous Profile: 12 13; New Profile: 11 13.;CM-MAC=e0:46:ee:8e:10:7b;CMTS-MAC=00:90:f0:6d:00:00;CM-QOS=1.1;CM-VER=3.1;
+Tue Apr 21 04:19:29 2026     Critical (3)     Started Unicast Maintenance Ranging - No Response received - T3 time-out;CM-MAC=e0:46:ee:8e:10:7b;CMTS-MAC=00:90:f0:6d:00:00;CM-QOS=1.1;CM-VER=3.1;
+Mon Apr 20 11:20:22 2026     Notice (6)     US profile assignment change. US Chan ID: 43; Previous Profile: 11 13; New Profile: 12 13.;CM-MAC=e0:46:ee:8e:10:7b;CMTS-MAC=00:90:f0:6d:00:00;CM-QOS=1.1;CM-VER=3.1;
+Mon Apr 20 10:52:07 2026     Notice (6)     US profile assignment change. US Chan ID: 43; Previous Profile: 12 13; New Profile: 11 13.;CM-MAC=e0:46:ee:8e:10:7b;CMTS-MAC=00:90:f0:6d:00:00;CM-QOS=1.1;CM-VER=3.1;
+Mon Apr 20 10:51:37 2026     Notice (6)     DS profile assignment change. DS Chan ID: 33; Previous Profile: ; New Profile: 1 2 3.;CM-MAC=e0:46:ee:8e:10:7b;CMTS-MAC=00:90:f0:6d:00:00;CM-QOS=1.1;CM-VER=3.1;
+Mon Apr 20 10:51:36 2026     Notice (6)     DS profile assignment change. DS Chan ID: 32; Previous Profile: ; New Profile: 1 2 3.;CM-MAC=e0:46:ee:8e:10:7b;CMTS-MAC=00:90:f0:6d:00:00;CM-QOS=1.1;CM-VER=3.1;
+Mon Apr 20 10:51:35 2026     Notice (6)     TLV-11 - unrecognized OID;CM-MAC=e0:46:ee:8e:10:7b;CMTS-MAC=00:90:f0:6d:00:00;CM-QOS=1.1;CM-VER=3.1;
+Mon Apr 20 10:51:28 2026     Notice (6)     Honoring MDD; IP provisioning mode = IPv6
+Mon Apr 20 10:51:22 2026     Critical (3)     SYNC Timing Synchronization failure - Failed to acquire QAM/QPSK symbol timing;;CM-MAC=e0:46:ee:8e:10:7b;CMTS-MAC=00:00:00:00:00:00;CM-QOS=1.1;CM-VER=3.1;
+Mon Apr 20 10:49:38 2026     Warning (5)     ToD request sent - No Response received;CM-MAC=e0:46:ee:8e:10:7b;CMTS-MAC=00:90:f0:6d:00:00;CM-QOS=1.1;CM-VER=3.1;
+Mon Apr 20 10:49:29 2026     Warning (5)     MDD message timeout;CM-MAC=e0:46:ee:8e:10:7b;CMTS-MAC=00:90:f0:6d:00:00;CM-QOS=1.1;CM-VER=3.1;
+Mon Apr 20 10:47:23 2026     Notice (6)     US profile assignment change. US Chan ID: 43; Previous Profile: 12 13; New Profile: 11 13.;CM-MAC=e0:46:ee:8e:10:7b;CMTS-MAC=00:90:f0:6d:00:00;CM-QOS=1.1;CM-VER=3.1;
+Mon Apr 20 10:46:50 2026     Notice (6)     DS profile assignment change. DS Chan ID: 33; Previous Profile: ; New Profile: 1 2 3.;CM-MAC=e0:46:ee:8e:10:7b;CMTS-MAC=00:90:f0:6d:00:00;CM-QOS=1.1;CM-VER=3.1;
+Mon Apr 20 10:46:48 2026     Notice (6)     DS profile assignment change. DS Chan ID: 32; Previous Profile: ; New Profile: 1 2 3.;CM-MAC=e0:46:ee:8e:10:7b;CMTS-MAC=00:90:f0:6d:00:00;CM-QOS=1.1;CM-VER=3.1;
+Mon Apr 20 10:46:47 2026     Notice (6)     TLV-11 - unrecognized OID;CM-MAC=e0:46:ee:8e:10:7b;CMTS-MAC=00:90:f0:6d:00:00;CM-QOS=1.1;CM-VER=3.1;
+Mon Apr 20 10:46:38 2026     Notice (6)     Honoring MDD; IP provisioning mode = IPv6
+Mon Apr 20 10:46:30 2026     Critical (3)     SYNC Timing Synchronization failure - Failed to acquire QAM/QPSK symbol timing;;CM-MAC=e0:46:ee:8e:10:7b;CMTS-MAC=00:00:00:00:00:00;CM-QOS=1.1;CM-VER=3.1;
+Mon Apr 20 10:41:56 2026     Warning (5)     ToD request sent - No Response received;CM-MAC=e0:46:ee:8e:10:7b;CMTS-MAC=00:90:f0:6d:00:00;CM-QOS=1.1;CM-VER=3.1;
+Mon Apr 20 10:41:48 2026     Warning (5)     MDD message timeout;CM-MAC=e0:46:ee:8e:10:7b;CMTS-MAC=00:90:f0:6d:00:00;CM-QOS=1.1;CM-VER=3.1;
+Mon Apr 20 10:38:49 2026     Notice (6)     CM-STATUS message sent. Event Type Code: 16; Chan ID: 194; DSID: N/A; MAC Addr: N/A; OFDM/OFDMA Profile ID: 3.;CM-MAC=e0:46:ee:8e:10:7b;CMTS-MAC=00:90:f0:6d:00:00;CM-QOS=1.1;CM-VER=3.1;
+Mon Apr 20 10:36:08 2026     Notice (6)     US profile assignment change. US Chan ID: 43; Previous Profile: 12 13; New Profile: 11 13.;CM-MAC=e0:46:ee:8e:10:7b;CMTS-MAC=00:90:f0:6d:00:00;CM-QOS=1.1;CM-VER=3.1;
+Mon Apr 20 10:35:31 2026     Critical (3)     No Ranging Response received - T3 time-out;CM-MAC=e0:46:ee:8e:10:7b;CMTS-MAC=00:90:f0:6d:00:00;CM-QOS=1.1;CM-VER=3.1;
+Mon Apr 20 10:35:23 2026     Notice (6)     DS profile assignment change. DS Chan ID: 33; Previous Profile: ; New Profile: 1 2 3.;CM-MAC=e0:46:ee:8e:10:7b;CMTS-MAC=00:90:f0:6d:00:00;CM-QOS=1.1;CM-VER=3.1;
+Mon Apr 20 10:35:22 2026     Notice (6)     DS profile assignment change. DS Chan ID: 32; Previous Profile: ; New Profile: 1 2 3.;CM-MAC=e0:46:ee:8e:10:7b;CMTS-MAC=00:90:f0:6d:00:00;CM-QOS=1.1;CM-VER=3.1;
+Mon Apr 20 10:35:21 2026     Critical (3)     SYNC Timing Synchronization failure - Loss of Sync;CM-MAC=e0:46:ee:8e:10:7b;CMTS-MAC=00:90:f0:6d:00:00;CM-QOS=1.1;CM-VER=3.1;
+Mon Apr 20 10:35:20 2026     Notice (6)     TLV-11 - unrecognized OID;CM-MAC=e0:46:ee:8e:10:7b;CMTS-MAC=00:90:f0:6d:00:00;CM-QOS=1.1;CM-VER=3.1;
+Mon Apr 20 10:35:12 2026     Notice (6)     Honoring MDD; IP provisioning mode = IPv6
+Mon Apr 20 10:35:05 2026     Critical (3)     SYNC Timing Synchronization failure - Failed to acquire QAM/QPSK symbol timing;;CM-MAC=e0:46:ee:8e:10:7b;CMTS-MAC=00:00:00:00:00:00;CM-QOS=1.1;CM-VER=3.1;
+Mon Apr 20 10:27:18 2026     Warning (5)     ToD request sent - No Response received;CM-MAC=e0:46:ee:8e:10:7b;CMTS-MAC=00:90:f0:6d:00:00;CM-QOS=1.1;CM-VER=3.1;
+Mon Apr 20 10:27:09 2026     Warning (5)     MDD message timeout;CM-MAC=e0:46:ee:8e:10:7b;CMTS-MAC=00:90:f0:6d:00:00;CM-QOS=1.1;CM-VER=3.1;
+Mon Apr 20 10:25:23 2026     Notice (6)     US profile assignment change. US Chan ID: 43; Previous Profile: 12 13; New Profile: 11 13.;CM-MAC=e0:46:ee:8e:10:7b;CMTS-MAC=00:90:f0:6d:00:00;CM-QOS=1.1;CM-VER=3.1;
+Mon Apr 20 10:24:43 2026     Notice (6)     DS profile assignment change. DS Chan ID: 33; Previous Profile: ; New Profile: 1 2 3.;CM-MAC=e0:46:ee:8e:10:7b;CMTS-MAC=00:90:f0:6d:00:00;CM-QOS=1.1;CM-VER=3.1;
+Mon Apr 20 10:24:42 2026     Notice (6)     DS profile assignment change. DS Chan ID: 32; Previous Profile: ; New Profile: 1 2 3.;CM-MAC=e0:46:ee:8e:10:7b;CMTS-MAC=00:90:f0:6d:00:00;CM-QOS=1.1;CM-VER=3.1;
+Mon Apr 20 10:24:40 2026     Critical (3)     SYNC Timing Synchronization failure - Loss of Sync;CM-MAC=e0:46:ee:8e:10:7b;CMTS-MAC=00:90:f0:6d:00:00;CM-QOS=1.1;CM-VER=3.1;
+ 
+Time: 2026-04-21 09:47:07
+modem_online: yes
